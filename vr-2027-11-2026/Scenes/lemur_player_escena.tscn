@@ -1,0 +1,1275 @@
+[gd_scene format=3 uid="uid://cy33haahaoewi"]
+
+[ext_resource type="Script" uid="uid://r76p5rpduvc3" path="res://Scripts/PlayerController.gd" id="1_sh1gv"]
+[ext_resource type="PackedScene" uid="uid://c1d4bcwwlnxed" path="res://Player/TEST LEMUR ANIMATION/lemur_godot.tscn" id="4_33a01"]
+[ext_resource type="Script" uid="uid://b3thuwi6a7wt" path="res://Scripts/LemurAnimationTreeSetup.gd" id="4_xqkq7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_f6a36"]
+height = 1.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_f6a36"]
+radius = 2.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t5jfb"]
+albedo_color = Color(1, 0.95686275, 0, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_f6a36"]
+radius = 0.48883057
+height = 0.97766113
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ykn7"]
+albedo_color = Color(0, 0, 0.8627451, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_t5jfb"]
+size = Vector3(1, 0.15136719, 1)
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_5xsen"]
+animation = &"lemur_area_atack_1_attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_xqkq7"]
+animation = &"lemur_dash_front"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_33a01"]
+animation = &"lemur_dead"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0rsug"]
+animation = &"lemur_fall_dead"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_thqda"]
+animation = &"lemur_idle_Sneaking"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_nvyvf"]
+animation = &"lemur_idle_normal"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_h5b2q"]
+animation = &"lemur_jump_gravity_part1"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_dm5x0"]
+animation = &"lemur_jump_normal_part1"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_sh1gv"]
+animation = &"lemur_jump_normal_part2"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0uo3q"]
+animation = &"lemur_rolling_loop"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_5bxm0"]
+animation = &"lemur_run_lemur"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_l7kw3"]
+animation = &"lemur_throw_front"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_56kq6"]
+animation = &"lemur_walk_Sneaking"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_sgh0b"]
+animation = &"lemur_walk_normal"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_87fl1"]
+animation = &"tail_grab_idle_normal"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_pbjyy"]
+animation = &"tail_grab_walk_normal"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pbpcv"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_hgs1m"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_e6yq2"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_o7whj"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_l4v0y"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_4c546"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8m838"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_l8vsh"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_6a03u"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_s1rkt"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_otbna"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_hh2cr"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_lwl1c"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_n2ky1"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_lqm8w"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_bsi32"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_dl2vh"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_if8rh"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_56get"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_mv4dy"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7ivoa"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_p0pvm"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nvwyv"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_bji5g"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nndus"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_igsxp"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_o3k1j"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_c0txs"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_bfop6"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3g54b"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gemeh"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3m44h"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_vmn4l"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8snm4"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ale8a"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_r8kme"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_cke2k"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_boa1b"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ejfe3"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fyxqk"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_n6qsa"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_s6ao1"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7ihsh"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_x05a1"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7oflt"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7kjgw"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_qcsgg"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_y4lhv"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3nite"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_i1vi7"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_vfgsm"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fqq1c"]
+xfade_time = 0.16
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_lxl73"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_vfi5m"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ffhfl"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_eruq6"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nh8df"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_k5vwf"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ym5p7"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jeiv8"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xy7gd"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_1jebe"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_31pgt"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jbwwp"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xkcod"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_n3iql"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_spfl4"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_5evfc"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_i8eqx"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_sbpwo"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ncxkp"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nhlkk"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_1gjkm"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ryb4h"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_4fbho"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ja7o1"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_wl57c"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_6v86k"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xr8yi"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xsvim"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_g6fxm"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_m6jui"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pbhqu"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7f56p"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_6sups"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_0atgk"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_oj4a8"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7ohfp"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8v7fi"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_e0675"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3ymnh"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_6bvi8"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_06i6t"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7qf5m"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_wj72k"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_c0set"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_py0mm"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_kcln7"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_p4406"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8ow1i"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_e7hgf"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nkub8"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_2h37j"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_yudfq"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8ngqh"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_svu6e"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_2i0io"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_17yin"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_1lj25"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jmrhd"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gfbgs"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tkv6l"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_27svs"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_w0bt0"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_m7ir3"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3d8yy"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_vowp2"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ymois"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_dva3i"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_uckwk"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tejbb"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_b52dk"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_mog4v"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fpp4e"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_aotf1"]
+xfade_time = 0.2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_11ygl"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_65rl0"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jegx1"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ejowu"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_di81s"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pxr44"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_0jday"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tq4jn"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7n4e7"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_l3nfn"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_yw6fp"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_hsutd"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_txya5"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_yetka"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gk4vr"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_vdgl5"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_0ll7m"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xig15"]
+xfade_time = 0.12
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_o1ijk"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ely6n"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_mo3ho"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_kmeog"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7ct31"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_egb4u"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_avf48"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ydhmm"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xdr7w"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_goftc"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3ncg5"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jlhtk"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nc0jp"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jooh5"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_e0aon"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_wy0oo"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_x2olv"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_bujdg"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_j5o15"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tesv6"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_b41hb"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7dgsf"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pq3sb"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_v5pwt"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_q5ybc"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_71xrv"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fgqlq"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_i4mv2"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gxauo"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ugb4n"]
+xfade_time = 0.08
+switch_mode = 2
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_bxhxi"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_epqow"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3r5o7"]
+xfade_time = 0.08
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jirdr"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_q01pa"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_d7fyx"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_777ht"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_il646"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_n31gj"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_mytjg"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_2vpe4"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_m15v4"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_st8p3"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_sueyd"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gsesj"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pewgo"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_h3csw"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nihka"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_lttat"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8lnu8"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_2d3j1"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_o506t"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_v28su"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fjfvl"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_plcra"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ss033"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_mx4j7"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_hb1me"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_opluv"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_n147r"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_knpk8"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8hiee"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_npsdb"]
+xfade_time = 0.14
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_8lnu8"]
+states/lemur_area_atack_1_attack/node = SubResource("AnimationNodeAnimation_5xsen")
+states/lemur_area_atack_1_attack/position = Vector2(-480, 100)
+states/lemur_dash_front/node = SubResource("AnimationNodeAnimation_xqkq7")
+states/lemur_dash_front/position = Vector2(159.36, 100.159996)
+states/lemur_dead/node = SubResource("AnimationNodeAnimation_33a01")
+states/lemur_dead/position = Vector2(160, 270)
+states/lemur_fall_dead/node = SubResource("AnimationNodeAnimation_0rsug")
+states/lemur_fall_dead/position = Vector2(480, 270)
+states/lemur_idle_Sneaking_loop/node = SubResource("AnimationNodeAnimation_thqda")
+states/lemur_idle_Sneaking_loop/position = Vector2(480, -240)
+states/lemur_idle_normal_loop/node = SubResource("AnimationNodeAnimation_nvyvf")
+states/lemur_idle_normal_loop/position = Vector2(-480, -240)
+states/lemur_jump_gravity_part1/node = SubResource("AnimationNodeAnimation_h5b2q")
+states/lemur_jump_gravity_part1/position = Vector2(480, -70)
+states/lemur_jump_normal_part1/node = SubResource("AnimationNodeAnimation_dm5x0")
+states/lemur_jump_normal_part1/position = Vector2(-160, -70)
+states/lemur_jump_normal_part2/node = SubResource("AnimationNodeAnimation_sh1gv")
+states/lemur_jump_normal_part2/position = Vector2(160, -70)
+states/lemur_rolling_loop/node = SubResource("AnimationNodeAnimation_0uo3q")
+states/lemur_rolling_loop/position = Vector2(-160, 100)
+states/lemur_run_lemur/node = SubResource("AnimationNodeAnimation_5bxm0")
+states/lemur_run_lemur/position = Vector2(160, -240)
+states/lemur_throw_front/node = SubResource("AnimationNodeAnimation_l7kw3")
+states/lemur_throw_front/position = Vector2(-160, 270)
+states/lemur_walk_Sneaking/node = SubResource("AnimationNodeAnimation_56kq6")
+states/lemur_walk_Sneaking/position = Vector2(-480, -70)
+states/lemur_walk_normal/node = SubResource("AnimationNodeAnimation_sgh0b")
+states/lemur_walk_normal/position = Vector2(-160, -240)
+states/tail_grab_idle_normal./node = SubResource("AnimationNodeAnimation_87fl1")
+states/tail_grab_idle_normal./position = Vector2(480, 100)
+states/tail_grab_walk_normal/node = SubResource("AnimationNodeAnimation_pbjyy")
+states/tail_grab_walk_normal/position = Vector2(-480, 270)
+transitions = ["lemur_idle_normal_loop", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_pbpcv"), "lemur_idle_normal_loop", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_hgs1m"), "lemur_idle_normal_loop", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_e6yq2"), "lemur_idle_normal_loop", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_o7whj"), "lemur_idle_normal_loop", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_l4v0y"), "lemur_idle_normal_loop", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_4c546"), "lemur_idle_normal_loop", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_8m838"), "lemur_walk_normal", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_l8vsh"), "lemur_walk_normal", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_6a03u"), "lemur_walk_normal", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_s1rkt"), "lemur_walk_normal", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_otbna"), "lemur_walk_normal", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_hh2cr"), "lemur_walk_normal", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_lwl1c"), "lemur_walk_normal", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_n2ky1"), "lemur_run_lemur", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_lqm8w"), "lemur_run_lemur", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_bsi32"), "lemur_run_lemur", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_dl2vh"), "lemur_run_lemur", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_if8rh"), "lemur_run_lemur", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_56get"), "lemur_run_lemur", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_mv4dy"), "lemur_run_lemur", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_7ivoa"), "lemur_idle_Sneaking_loop", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_p0pvm"), "lemur_idle_Sneaking_loop", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_nvwyv"), "lemur_idle_Sneaking_loop", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_bji5g"), "lemur_idle_Sneaking_loop", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_nndus"), "lemur_idle_Sneaking_loop", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_igsxp"), "lemur_idle_Sneaking_loop", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_o3k1j"), "lemur_idle_Sneaking_loop", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_c0txs"), "lemur_walk_Sneaking", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_bfop6"), "lemur_walk_Sneaking", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_3g54b"), "lemur_walk_Sneaking", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_gemeh"), "lemur_walk_Sneaking", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_3m44h"), "lemur_walk_Sneaking", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_vmn4l"), "lemur_walk_Sneaking", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_8snm4"), "lemur_walk_Sneaking", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_ale8a"), "lemur_rolling_loop", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_r8kme"), "lemur_rolling_loop", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_cke2k"), "lemur_rolling_loop", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_boa1b"), "lemur_rolling_loop", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_ejfe3"), "lemur_rolling_loop", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_fyxqk"), "lemur_rolling_loop", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_n6qsa"), "lemur_rolling_loop", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_s6ao1"), "tail_grab_idle_normal.", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_7ihsh"), "tail_grab_idle_normal.", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_x05a1"), "tail_grab_idle_normal.", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_7oflt"), "tail_grab_idle_normal.", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_7kjgw"), "tail_grab_idle_normal.", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_qcsgg"), "tail_grab_idle_normal.", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_y4lhv"), "tail_grab_idle_normal.", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_3nite"), "tail_grab_walk_normal", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_i1vi7"), "tail_grab_walk_normal", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_vfgsm"), "tail_grab_walk_normal", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_fqq1c"), "tail_grab_walk_normal", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_lxl73"), "tail_grab_walk_normal", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_vfi5m"), "tail_grab_walk_normal", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_ffhfl"), "tail_grab_walk_normal", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_eruq6"), "lemur_idle_normal_loop", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_nh8df"), "lemur_jump_normal_part1", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_k5vwf"), "lemur_idle_normal_loop", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_ym5p7"), "lemur_jump_normal_part2", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_jeiv8"), "lemur_idle_normal_loop", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_xy7gd"), "lemur_jump_gravity_part1", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_1jebe"), "lemur_idle_normal_loop", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_31pgt"), "lemur_idle_normal_loop", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_jbwwp"), "lemur_idle_normal_loop", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_xkcod"), "lemur_walk_normal", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_n3iql"), "lemur_jump_normal_part1", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_spfl4"), "lemur_walk_normal", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_5evfc"), "lemur_jump_normal_part2", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_i8eqx"), "lemur_walk_normal", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_sbpwo"), "lemur_jump_gravity_part1", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_ncxkp"), "lemur_walk_normal", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_nhlkk"), "lemur_walk_normal", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_1gjkm"), "lemur_walk_normal", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_ryb4h"), "lemur_run_lemur", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_4fbho"), "lemur_jump_normal_part1", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_ja7o1"), "lemur_run_lemur", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_wl57c"), "lemur_jump_normal_part2", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_6v86k"), "lemur_run_lemur", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_xr8yi"), "lemur_jump_gravity_part1", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_xsvim"), "lemur_run_lemur", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_g6fxm"), "lemur_run_lemur", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_m6jui"), "lemur_run_lemur", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_pbhqu"), "lemur_idle_Sneaking_loop", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_7f56p"), "lemur_jump_normal_part1", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_6sups"), "lemur_idle_Sneaking_loop", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_0atgk"), "lemur_jump_normal_part2", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_oj4a8"), "lemur_idle_Sneaking_loop", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_7ohfp"), "lemur_jump_gravity_part1", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_8v7fi"), "lemur_idle_Sneaking_loop", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_e0675"), "lemur_idle_Sneaking_loop", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_3ymnh"), "lemur_idle_Sneaking_loop", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_6bvi8"), "lemur_walk_Sneaking", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_06i6t"), "lemur_jump_normal_part1", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_7qf5m"), "lemur_walk_Sneaking", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_wj72k"), "lemur_jump_normal_part2", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_c0set"), "lemur_walk_Sneaking", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_py0mm"), "lemur_jump_gravity_part1", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_kcln7"), "lemur_walk_Sneaking", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_p4406"), "lemur_walk_Sneaking", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_8ow1i"), "lemur_walk_Sneaking", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_e7hgf"), "lemur_rolling_loop", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_nkub8"), "lemur_jump_normal_part1", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_2h37j"), "lemur_rolling_loop", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_yudfq"), "lemur_jump_normal_part2", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_8ngqh"), "lemur_rolling_loop", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_svu6e"), "lemur_jump_gravity_part1", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_2i0io"), "lemur_rolling_loop", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_17yin"), "lemur_rolling_loop", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_1lj25"), "lemur_rolling_loop", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_jmrhd"), "tail_grab_idle_normal.", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_gfbgs"), "lemur_jump_normal_part1", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_tkv6l"), "tail_grab_idle_normal.", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_27svs"), "lemur_jump_normal_part2", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_w0bt0"), "tail_grab_idle_normal.", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_m7ir3"), "lemur_jump_gravity_part1", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_3d8yy"), "tail_grab_idle_normal.", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_vowp2"), "tail_grab_idle_normal.", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_ymois"), "tail_grab_idle_normal.", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_dva3i"), "tail_grab_walk_normal", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_uckwk"), "lemur_jump_normal_part1", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_tejbb"), "tail_grab_walk_normal", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_b52dk"), "lemur_jump_normal_part2", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_mog4v"), "tail_grab_walk_normal", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_fpp4e"), "lemur_jump_gravity_part1", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_aotf1"), "tail_grab_walk_normal", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_11ygl"), "tail_grab_walk_normal", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_65rl0"), "tail_grab_walk_normal", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_jegx1"), "lemur_jump_normal_part1", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_ejowu"), "lemur_jump_normal_part1", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_di81s"), "lemur_jump_normal_part1", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_pxr44"), "lemur_jump_normal_part1", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_0jday"), "lemur_jump_normal_part1", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_tq4jn"), "lemur_jump_normal_part2", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_7n4e7"), "lemur_jump_normal_part2", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_l3nfn"), "lemur_jump_normal_part2", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_yw6fp"), "lemur_jump_normal_part2", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_hsutd"), "lemur_jump_normal_part2", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_txya5"), "lemur_jump_gravity_part1", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_yetka"), "lemur_jump_gravity_part1", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_gk4vr"), "lemur_jump_gravity_part1", "lemur_area_atack_1_attack", SubResource("AnimationNodeStateMachineTransition_vdgl5"), "lemur_jump_gravity_part1", "lemur_dash_front", SubResource("AnimationNodeStateMachineTransition_0ll7m"), "lemur_jump_gravity_part1", "lemur_throw_front", SubResource("AnimationNodeStateMachineTransition_xig15"), "lemur_area_atack_1_attack", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_o1ijk"), "lemur_area_atack_1_attack", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_ely6n"), "lemur_area_atack_1_attack", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_mo3ho"), "lemur_area_atack_1_attack", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_kmeog"), "lemur_area_atack_1_attack", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_7ct31"), "lemur_area_atack_1_attack", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_egb4u"), "lemur_area_atack_1_attack", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_avf48"), "lemur_area_atack_1_attack", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_ydhmm"), "lemur_area_atack_1_attack", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_xdr7w"), "lemur_area_atack_1_attack", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_goftc"), "lemur_area_atack_1_attack", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_3ncg5"), "lemur_dash_front", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_jlhtk"), "lemur_dash_front", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_nc0jp"), "lemur_dash_front", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_jooh5"), "lemur_dash_front", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_e0aon"), "lemur_dash_front", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_wy0oo"), "lemur_dash_front", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_x2olv"), "lemur_dash_front", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_bujdg"), "lemur_dash_front", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_j5o15"), "lemur_dash_front", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_tesv6"), "lemur_dash_front", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_b41hb"), "lemur_dash_front", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_7dgsf"), "lemur_throw_front", "lemur_idle_normal_loop", SubResource("AnimationNodeStateMachineTransition_pq3sb"), "lemur_throw_front", "lemur_walk_normal", SubResource("AnimationNodeStateMachineTransition_v5pwt"), "lemur_throw_front", "lemur_run_lemur", SubResource("AnimationNodeStateMachineTransition_q5ybc"), "lemur_throw_front", "lemur_idle_Sneaking_loop", SubResource("AnimationNodeStateMachineTransition_71xrv"), "lemur_throw_front", "lemur_walk_Sneaking", SubResource("AnimationNodeStateMachineTransition_fgqlq"), "lemur_throw_front", "lemur_rolling_loop", SubResource("AnimationNodeStateMachineTransition_i4mv2"), "lemur_throw_front", "tail_grab_idle_normal.", SubResource("AnimationNodeStateMachineTransition_gxauo"), "lemur_throw_front", "tail_grab_walk_normal", SubResource("AnimationNodeStateMachineTransition_ugb4n"), "lemur_throw_front", "lemur_jump_normal_part1", SubResource("AnimationNodeStateMachineTransition_bxhxi"), "lemur_throw_front", "lemur_jump_normal_part2", SubResource("AnimationNodeStateMachineTransition_epqow"), "lemur_throw_front", "lemur_jump_gravity_part1", SubResource("AnimationNodeStateMachineTransition_3r5o7"), "lemur_idle_normal_loop", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_jirdr"), "lemur_walk_normal", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_q01pa"), "lemur_run_lemur", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_d7fyx"), "lemur_idle_Sneaking_loop", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_777ht"), "lemur_walk_Sneaking", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_il646"), "lemur_rolling_loop", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_n31gj"), "tail_grab_idle_normal.", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_mytjg"), "tail_grab_walk_normal", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_2vpe4"), "lemur_jump_normal_part1", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_m15v4"), "lemur_jump_normal_part2", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_st8p3"), "lemur_jump_gravity_part1", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_sueyd"), "lemur_area_atack_1_attack", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_gsesj"), "lemur_dash_front", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_pewgo"), "lemur_throw_front", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_h3csw"), "lemur_dead", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_nihka"), "lemur_idle_normal_loop", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_lttat"), "lemur_walk_normal", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_8lnu8"), "lemur_run_lemur", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_2d3j1"), "lemur_idle_Sneaking_loop", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_o506t"), "lemur_walk_Sneaking", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_v28su"), "lemur_rolling_loop", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_fjfvl"), "tail_grab_idle_normal.", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_plcra"), "tail_grab_walk_normal", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_ss033"), "lemur_jump_normal_part1", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_mx4j7"), "lemur_jump_normal_part2", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_hb1me"), "lemur_jump_gravity_part1", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_opluv"), "lemur_area_atack_1_attack", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_n147r"), "lemur_dash_front", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_knpk8"), "lemur_throw_front", "lemur_fall_dead", SubResource("AnimationNodeStateMachineTransition_8hiee"), "lemur_fall_dead", "lemur_dead", SubResource("AnimationNodeStateMachineTransition_npsdb")]
+graph_offset = Vector2(-585, -250)
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=699392985 node_paths=PackedStringArray("pivot_node")]
+axis_lock_angular_x = true
+axis_lock_angular_y = true
+axis_lock_angular_z = true
+floor_snap_length = 0.2
+safe_margin = 0.02
+script = ExtResource("1_sh1gv")
+pivot_node = NodePath("Pivot")
+invert_model_forward = true
+direct_look_rotation = true
+attack_blend_out_lead = 0.19
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=206843178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CapsuleShape3D_f6a36")
+
+[node name="RayCast3D_down" type="RayCast3D" parent="." unique_id=2118269583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+visible = false
+enabled = false
+target_position = Vector3(0, -1.2, 0)
+hit_from_inside = true
+
+[node name="RayCast3D_up" type="RayCast3D" parent="." unique_id=799724231]
+transform = Transform3D(1, 1.5285484e-14, 1.7484555e-07, 0, -1, 8.742278e-08, 1.7484555e-07, -8.742278e-08, -1, 0, 0.5, 0)
+visible = false
+enabled = false
+target_position = Vector3(0, -1.2, 0)
+hit_from_inside = true
+
+[node name="RayCast3D_front" type="RayCast3D" parent="." unique_id=645473773]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.5, 0)
+visible = false
+enabled = false
+target_position = Vector3(0, -1.2, 0)
+hit_from_inside = true
+
+[node name="RayCast3D_back" type="RayCast3D" parent="." unique_id=1386315655]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0.5, 0)
+visible = false
+enabled = false
+target_position = Vector3(0, -1.2, 0)
+hit_from_inside = true
+
+[node name="RayCast3D_left" type="RayCast3D" parent="." unique_id=598889327]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0.5, 0)
+visible = false
+enabled = false
+target_position = Vector3(0, -1.2, 0)
+hit_from_inside = true
+
+[node name="RayCast3D_rigth" type="RayCast3D" parent="." unique_id=1428857096]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, 0, 0.5, 0)
+visible = false
+enabled = false
+target_position = Vector3(0, -1.2, 0)
+hit_from_inside = true
+
+[node name="ShapeCast3D" type="ShapeCast3D" parent="." unique_id=214953469]
+shape = SubResource("SphereShape3D_f6a36")
+target_position = Vector3(0, 0.5, 0)
+max_results = 1
+collide_with_areas = true
+
+[node name="RayCastPies" type="RayCast3D" parent="." unique_id=1118076985]
+target_position = Vector3(0, -0.1, 0)
+hit_from_inside = true
+
+[node name="Pivot" type="Node3D" parent="." unique_id=641742305]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Pivot" unique_id=1833453264]
+visible = false
+material_override = SubResource("StandardMaterial3D_t5jfb")
+mesh = SubResource("CapsuleMesh_f6a36")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Pivot" unique_id=45520930]
+transform = Transform3D(0.40541923, 0, 0.40541923, 0, 0.5121269, 0, -0.40541923, 0, 0.40541923, 0, 0, 0.28700525)
+visible = false
+material_override = SubResource("StandardMaterial3D_8ykn7")
+mesh = SubResource("BoxMesh_t5jfb")
+
+[node name="Lemur_godot" parent="Pivot" unique_id=1354709556 instance=ExtResource("4_33a01")]
+
+[node name="lemur_Armature" parent="Pivot/Lemur_godot" index="0" unique_id=100184270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.00033855438, -3.0560756)
+
+[node name="Skeleton3D" parent="Pivot/Lemur_godot/lemur_Armature" index="0" unique_id=1013058810]
+bones/0/position = Vector3(-0.0031496324, 0.20862223, 3.1523805)
+bones/0/rotation = Quaternion(0.36846352, 0.031946678, 0.054355573, 0.9275018)
+bones/1/position = Vector3(2.7939677e-09, 0.055550825, -0.002418175)
+bones/1/rotation = Quaternion(0.049155906, 1.6792338e-09, 2.0647186e-09, 0.9987911)
+bones/2/rotation = Quaternion(0.22600274, 7.1704404e-10, 4.7802956e-10, 0.97412664)
+bones/3/rotation = Quaternion(0.15639743, 2.799312e-09, 1.2965232e-09, 0.98769426)
+bones/5/rotation = Quaternion(-0.7388956, -0.05571918, -0.03734867, 0.6704728)
+bones/7/position = Vector3(0.05610952, 0.121290416, 0.065002054)
+bones/7/rotation = Quaternion(0.4866019, 0.6581716, 0.5345399, 0.21046597)
+bones/9/position = Vector3(-0.056109566, 0.12129043, 0.06500201)
+bones/9/rotation = Quaternion(-0.48660195, 0.65817136, 0.53454006, -0.21046591)
+bones/10/rotation = Quaternion(-0.07422545, -0.0686261, -0.477205, 0.87295854)
+bones/11/rotation = Quaternion(-0.014814137, 0.00050278736, 0.010622307, 0.9998337)
+bones/12/rotation = Quaternion(1.10361746e-07, -1.0803342e-07, 3.3574182e-07, 1)
+bones/13/rotation = Quaternion(-0.07422545, 0.06862608, 0.477205, 0.87295854)
+bones/14/rotation = Quaternion(-0.014814136, -0.0005027945, -0.010622288, 0.9998337)
+bones/15/rotation = Quaternion(1.0617079e-07, 1.11525885e-07, -3.0966478e-07, 1)
+bones/16/position = Vector3(-7.450633e-09, 0.03526323, 0.02371141)
+bones/16/rotation = Quaternion(0.83809835, 2.8723824e-07, 3.8055674e-07, 0.5455192)
+bones/17/position = Vector3(0.023887055, 0.07535539, -0.00026061232)
+bones/17/rotation = Quaternion(-0.57257605, -0.41359, 0.57653135, -0.41074517)
+bones/18/rotation = Quaternion(0.038420897, -0.34307244, 0.54688376, 0.76272106)
+bones/19/rotation = Quaternion(9.161887e-08, -1.3597311e-07, 0.24310438, 0.9700002)
+bones/20/rotation = Quaternion(-0.3536878, 0.28539532, -0.06683028, 0.88825005)
+bones/21/position = Vector3(-0.027750399, 0.017208647, 0.005572283)
+bones/21/rotation = Quaternion(-0.4488189, 0.4849134, -0.7350582, -0.15202032)
+bones/21/scale = Vector3(0.70000005, 0.69999975, 0.6999998)
+bones/22/rotation = Quaternion(-0.117946416, 0.0190979, -0.07897206, 0.9896906)
+bones/23/rotation = Quaternion(-0.35103774, -0.2634232, -0.67728984, 0.5904737)
+bones/24/position = Vector3(0.00024720214, 0.027629694, -0.01176767)
+bones/24/rotation = Quaternion(0.016063148, 0.9326958, -0.28809315, 0.21638586)
+bones/24/scale = Vector3(0.69999987, 0.69999987, 0.69999975)
+bones/26/rotation = Quaternion(-0.3447559, -0.0015970133, -0.006398633, 0.93866926)
+bones/27/rotation = Quaternion(-0.45995727, 0.017519353, -0.07926304, 0.8842227)
+bones/28/position = Vector3(0.0337017, 0.029915934, 0.0058422023)
+bones/28/rotation = Quaternion(0.19384469, 0.9298142, -0.20308766, 0.23796065)
+bones/28/scale = Vector3(0.69999987, 0.69999903, 0.6999998)
+bones/29/rotation = Quaternion(-0.33658758, -0.006620409, -0.053190492, 0.94012547)
+bones/30/rotation = Quaternion(-0.44191042, 0.01583418, -0.14195774, 0.8856143)
+bones/31/position = Vector3(-0.029111948, 0.01609737, -0.020828119)
+bones/31/rotation = Quaternion(-0.28479975, 0.8531096, -0.36602035, 0.23900257)
+bones/31/scale = Vector3(0.70000005, 0.6999998, 0.7)
+bones/32/rotation = Quaternion(-0.4175013, -0.02654026, 0.067247555, 0.90579575)
+bones/33/rotation = Quaternion(-0.42252535, 0.045315906, 0.05258628, 0.90368885)
+bones/34/position = Vector3(-0.023885554, 0.07537163, -0.00063330587)
+bones/34/rotation = Quaternion(0.5679155, -0.4169892, 0.58084536, 0.40768966)
+bones/35/rotation = Quaternion(0.108623385, 0.43838292, -0.39599082, 0.7995078)
+bones/36/rotation = Quaternion(-1.648441e-07, 1.2665987e-07, -0.43074775, 0.90247244)
+bones/37/rotation = Quaternion(-0.33904573, -0.13778783, 0.019820582, 0.9304138)
+bones/50/position = Vector3(0.0052655893, 0.028441716, -0.007999335)
+bones/50/rotation = Quaternion(0.14018112, 0.9283953, -0.33940864, 0.0568629)
+bones/50/scale = Vector3(0.70000005, 0.70000017, 0.6999999)
+bones/51/rotation = Quaternion(-0.3663991, 0.0027460873, -0.038491715, 0.9296573)
+bones/52/rotation = Quaternion(-0.5107445, -0.0076458654, -0.039058276, 0.8588108)
+bones/53/position = Vector3(-0.032130998, 0.03272494, -0.012205605)
+bones/53/rotation = Quaternion(-0.087887555, 0.9312017, -0.3462571, 0.072423905)
+bones/53/scale = Vector3(0.70000017, 0.69999963, 0.6999999)
+bones/54/rotation = Quaternion(-0.37702268, 0.0008071392, 0.006886279, 0.92617816)
+bones/55/rotation = Quaternion(-0.517103, -0.0053799055, 0.050368994, 0.8544229)
+bones/56/position = Vector3(0.034033872, 0.014934017, 0.0001839026)
+bones/56/rotation = Quaternion(0.48877642, 0.8461575, -0.21239647, 0.0017053082)
+bones/56/scale = Vector3(0.70000035, 0.6999997, 0.6999999)
+bones/57/rotation = Quaternion(-0.40931752, 0.040448077, -0.15387519, 0.89841276)
+bones/58/rotation = Quaternion(-0.3989183, -0.02811646, -0.25733873, 0.8796878)
+bones/59/position = Vector3(0.017966956, 0.01506647, 0.021205327)
+bones/59/rotation = Quaternion(0.5886652, 0.47303516, -0.5880613, 0.2896464)
+bones/59/scale = Vector3(0.7, 0.69999987, 0.69999987)
+bones/60/rotation = Quaternion(-0.1584118, -0.07834688, 0.20959324, 0.9616851)
+bones/61/rotation = Quaternion(-0.21662082, 0.310205, 0.69341046, 0.613213)
+bones/62/rotation = Quaternion(-0.16092612, 0.7736999, 0.610778, 0.04941224)
+bones/62/scale = Vector3(1.0000032, 0.9999999, 0.9999966)
+bones/63/rotation = Quaternion(-0.6866017, -5.6694256e-07, -4.859175e-07, 0.7270338)
+bones/64/rotation = Quaternion(0.6827774, -0.3046942, 0.082960665, 0.6588581)
+bones/65/rotation = Quaternion(0.19895309, -6.411968e-05, -0.00031571952, 0.98000896)
+bones/67/rotation = Quaternion(-0.009582543, 0.46985358, 0.8596117, 0.20053327)
+bones/68/rotation = Quaternion(-0.71490234, 6.661284e-07, 5.7206483e-07, 0.69922435)
+bones/69/rotation = Quaternion(0.88044703, 0.28397754, 0.15383242, 0.3471391)
+bones/70/rotation = Quaternion(0.20469244, -0.013281861, 0.0027676565, 0.9787323)
+bones/72/position = Vector3(0.00040627253, -0.022370815, -0.068269216)
+bones/72/rotation = Quaternion(-0.8999902, 0.05028522, 0.058927033, 0.4289717)
+bones/73/rotation = Quaternion(0.29349706, -0.1040885, 0.2037906, 0.9281673)
+bones/74/rotation = Quaternion(0.49886563, -0.040785756, 0.019120893, 0.865508)
+bones/75/rotation = Quaternion(0.41622245, -0.24369001, -0.098574616, 0.87043506)
+bones/76/rotation = Quaternion(0.32048595, 0.0140066445, 0.03856898, 0.94636416)
+bones/77/rotation = Quaternion(0.41901243, 0.022755025, -0.018812068, 0.9075004)
+bones/78/rotation = Quaternion(0.5174476, -0.015803508, -0.053272434, 0.85390884)
+bones/79/rotation = Quaternion(-0.010780167, -0.9163636, -0.39634064, 0.05546011)
+bones/80/position = Vector3(0.0013912088, 0.0026888011, 0.012792966)
+bones/80/rotation = Quaternion(0.19074802, 0.14700885, 0.1555265, 0.95802677)
+bones/81/rotation = Quaternion(-0.29763097, -0.05135519, 0.082924776, 0.94968516)
+bones/82/rotation = Quaternion(-0.2412541, 0.07321473, 0.0057009016, 0.96767944)
+bones/83/rotation = Quaternion(-0.16383599, -0.0189488, 0.0105280215, 0.9862494)
+bones/84/position = Vector3(0.0013621164, 0.002354136, 0.0129207345)
+bones/84/rotation = Quaternion(0.17807548, -0.054072015, -0.17662965, 0.9665234)
+bones/85/rotation = Quaternion(-0.22683236, 0.03232933, 0.1715491, 0.95816123)
+bones/86/rotation = Quaternion(-0.18754484, -0.022430973, 0.028781118, 0.98157805)
+bones/87/rotation = Quaternion(-0.17896163, 0.056282938, 0.07963217, 0.9790116)
+bones/88/position = Vector3(0.0011566282, 0.002336487, 0.013015581)
+bones/88/rotation = Quaternion(-0.095603995, -0.25378788, -0.24584909, 0.9305965)
+bones/89/rotation = Quaternion(-0.4304521, -0.34942466, 0.36720693, 0.7468417)
+bones/90/rotation = Quaternion(0.15972784, -0.15521595, -0.09460196, 0.9702812)
+bones/91/position = Vector3(3.0234204e-08, 1.316718e-07, -2.7549444e-08)
+bones/91/rotation = Quaternion(0.608956, 0.01585098, -0.115689054, 0.78456193)
+bones/92/position = Vector3(-0.13177207, -0.04248037, -0.18878989)
+bones/92/rotation = Quaternion(0.8811515, -0.084165215, -0.3196462, -0.33810443)
+bones/93/position = Vector3(-0.016680568, 0.013530188, -0.24670973)
+bones/93/rotation = Quaternion(0.8810963, -0.016744511, -0.13316365, -0.45349354)
+bones/94/position = Vector3(0.08451581, -0.0786619, -0.14555721)
+bones/94/rotation = Quaternion(0.7392457, 0.35995847, -0.52462196, -0.22072026)
+bones/95/rotation = Quaternion(0, 0.0024074046, 0, 0.9999972)
+bones/96/position = Vector3(-0.018327663, 0.20862223, 3.1523287)
+bones/96/rotation = Quaternion(0.36833152, 0.029713707, 0.055242453, 0.92757607)
+bones/97/position = Vector3(-5.8207723e-09, 0.0630121, -4.2109587e-08)
+bones/97/rotation = Quaternion(1, 2.5980547e-09, -7.526507e-08, -1.5255214e-08)
+bones/98/position = Vector3(0.05911535, 0.09389884, 9.337801e-05)
+bones/98/rotation = Quaternion(0.0041799587, 0.99479693, -0.10179117, -0.00042841784)
+bones/99/position = Vector3(-1.7547345e-08, 0.12623961, -0.00013916651)
+bones/99/rotation = Quaternion(-0.203778, -7.4764847e-07, -1.14005374e-07, 0.97901714)
+bones/100/position = Vector3(6.821364e-09, 0.09786858, 0.00064340985)
+bones/100/rotation = Quaternion(0.7690234, -0.10542418, 0.08026207, 0.6253375)
+bones/101/position = Vector3(-1.9428242e-05, 0.09123112, -0.04177577)
+bones/101/rotation = Quaternion(-0.014258843, 0.013037852, -0.0060918154, 0.9997948)
+bones/102/position = Vector3(-0.059115347, 0.093898915, -0.0012990509)
+bones/102/rotation = Quaternion(-0.0041854316, 0.99607253, -0.08844167, 0.00037232792)
+bones/103/position = Vector3(-1.4505197e-08, 0.12564145, 0.00013983951)
+bones/103/rotation = Quaternion(-0.17539854, 7.674618e-07, 1.1734473e-07, 0.9844976)
+bones/104/position = Vector3(-2.4465441e-08, 0.097533576, -0.00064728037)
+bones/104/rotation = Quaternion(0.75880015, 0.10733998, -0.08454896, 0.6368297)
+bones/105/position = Vector3(-2.0055106e-05, 0.08865492, -0.041775472)
+bones/105/rotation = Quaternion(-0.0141392965, -0.022370609, 0.010165189, 0.9995981)
+bones/106/rotation = Quaternion(0.049155906, 1.6801412e-09, 2.0831559e-09, 0.9987911)
+bones/107/rotation = Quaternion(0.22600277, 7.170441e-10, 4.7802956e-10, 0.9741267)
+bones/108/rotation = Quaternion(0.15639743, 2.799312e-09, 1.0607917e-09, 0.98769426)
+bones/110/rotation = Quaternion(-0.7388956, -0.05571918, -0.03734867, 0.6704728)
+bones/111/position = Vector3(-1.8626451e-09, 0.10642086, 0.25487208)
+bones/112/position = Vector3(0.14126536, 0.005641819, -0.003695675)
+bones/113/position = Vector3(-0.14126533, 0.005641734, -0.0036956992)
+bones/114/position = Vector3(0.08654742, 0.040570565, -0.00318918)
+bones/115/position = Vector3(-0.08654739, 0.040570725, -0.0031891302)
+bones/116/position = Vector3(8.381903e-09, 0.060417395, -6.602649e-09)
+bones/117/position = Vector3(0.2268216, 0.10112159, 0.25487205)
+bones/119/position = Vector3(0.023887042, 0.07535536, -0.00026056042)
+bones/119/rotation = Quaternion(-0.57257617, -0.41359004, 0.5765313, -0.41074517)
+bones/120/position = Vector3(0.071540125, 0.059229497, -0.00049244025)
+bones/120/rotation = Quaternion(0.57367164, 0.4377802, -0.56556284, 0.39923456)
+bones/121/position = Vector3(0.00017745979, 0.16200544, 7.850841e-08)
+bones/121/rotation = Quaternion(1.2197708e-07, -1.3035222e-07, 0.095731735, 0.99540716)
+bones/122/position = Vector3(-0.00063869887, 0.16176902, 6.4542064e-08)
+bones/122/rotation = Quaternion(0.09782626, 0.21186966, -0.1549844, 0.9599589)
+bones/123/position = Vector3(-0.02388555, 0.07537164, -0.0006333197)
+bones/123/rotation = Quaternion(0.56791544, -0.41698915, 0.58084536, 0.40768963)
+bones/124/position = Vector3(-0.07154014, 0.05927815, -0.0016104929)
+bones/124/rotation = Quaternion(0.57395464, -0.43740988, 0.5653045, 0.39959913)
+bones/125/position = Vector3(0.0001774178, 0.16198985, -8.160637e-08)
+bones/125/rotation = Quaternion(-1.2327199e-07, 1.3601097e-07, -0.104027644, 0.9945744)
+bones/126/position = Vector3(-0.00063646625, 0.16209446, -5.0608783e-08)
+bones/126/rotation = Quaternion(0.0020921708, 0.06485391, 0.19012119, 0.9796141)
+bones/127/position = Vector3(-0.2305626, 0.4160025, 3.029141)
+bones/127/rotation = Quaternion(-0.9784192, -0.10097468, 0.0282564, 0.17804953)
+bones/128/position = Vector3(-0.013658716, -0.11068118, -0.16615747)
+bones/129/position = Vector3(-0.0037216991, 0.38155198, 3.0737433)
+bones/129/rotation = Quaternion(-1.3208946e-05, 0.0017549025, 0.0019083583, 0.99999666)
+bones/130/position = Vector3(0.048782915, 0.04204096, 3.1903975)
+bones/130/rotation = Quaternion(0.11775464, 0.6972413, 0.6967705, -0.12041359)
+bones/131/position = Vector3(-8.503269e-09, -0.10956307, 4.0473296e-09)
+bones/131/rotation = Quaternion(3.955989e-11, 5.959322e-11, 1.490298e-08, 1)
+bones/132/position = Vector3(2.9510494e-07, 0.09130162, -0.041775886)
+bones/132/rotation = Quaternion(-0.21289527, 0.014056382, -0.003063292, 0.9769691)
+bones/133/position = Vector3(3.1740086e-07, 0.09130156, -0.041775938)
+bones/133/rotation = Quaternion(-0.014258837, 0.013037355, -0.006091893, 0.9997948)
+bones/134/position = Vector3(-0.044407256, 0.09919926, 3.463104)
+bones/134/rotation = Quaternion(-8.1192484e-05, 0.0363828, 0.0019071528, 0.9993361)
+bones/135/position = Vector3(-0.10401781, 0.039768763, 3.0726998)
+bones/135/rotation = Quaternion(-0.18339768, 0.6829172, 0.6835978, 0.180786)
+bones/136/position = Vector3(-2.2557141e-07, -0.10630009, 2.7387692e-10)
+bones/136/rotation = Quaternion(-1.8189355e-11, -1.872635e-11, -1.4870807e-08, 1)
+bones/137/position = Vector3(1.0683115e-07, 0.088584535, -0.041775443)
+bones/137/rotation = Quaternion(-0.21854085, -0.010741449, 0.0024050393, 0.97576576)
+bones/138/position = Vector3(2.08647e-07, 0.08858467, -0.04177534)
+bones/138/rotation = Quaternion(-0.0141393365, -0.022371778, 0.010165132, 0.9995981)
+bones/139/position = Vector3(-0.058893, 0.097081386, 3.3533318)
+bones/139/rotation = Quaternion(0.00022474767, -0.12313279, 0.0018947591, 0.99238837)
+bones/140/position = Vector3(0.21997675, 0.39924008, 3.1324506)
+bones/140/rotation = Quaternion(-0.39529976, -0.015845485, 0.061024904, 0.9163859)
+bones/141/position = Vector3(0.1985991, 0.0533967, 3.4629176)
+bones/141/rotation = Quaternion(0.78984785, 0.29917243, -0.06085346, 0.53191453)
+bones/141/scale = Vector3(0.6000002, 0.6000001, 0.6000001)
+bones/142/position = Vector3(-0.25499967, 0.2895232, 3.0985157)
+bones/142/rotation = Quaternion(-0.39529976, -0.015845487, 0.06102491, 0.9163859)
+bones/143/position = Vector3(-0.20388076, 0.05197209, 3.4634943)
+bones/143/rotation = Quaternion(0.7255607, -0.12498993, 0.28941777, 0.6116997)
+bones/143/scale = Vector3(0.6000003, 0.59999996, 0.60000014)
+bones/144/position = Vector3(0.22417712, 0.071941555, 3.5109606)
+bones/144/rotation = Quaternion(-0.038140703, 0.2040093, -0.10633123, 0.9724295)
+bones/144/scale = Vector3(0.6000002, 0.6000002, 0.6000001)
+bones/145/position = Vector3(0.018032493, -0.13250533, 0.090582386)
+bones/145/rotation = Quaternion(-0.044873618, 0.41803333, 0.9033316, -0.085010275)
+bones/146/position = Vector3(0.10285688, -0.11318294, 0.07147506)
+bones/146/rotation = Quaternion(0.10875504, 0.42210662, 0.89073384, -0.12880832)
+bones/147/position = Vector3(-0.08331347, -0.14898661, 0.053591385)
+bones/147/rotation = Quaternion(-0.24689005, 0.4051327, 0.8802684, 0.0063593374)
+bones/148/position = Vector3(-0.09314573, -0.14103575, -0.10781255)
+bones/148/rotation = Quaternion(0.8796076, -0.0152718555, -0.47543365, 0.0044756676)
+bones/149/position = Vector3(-0.23097742, 0.08283192, 3.5101988)
+bones/149/rotation = Quaternion(-0.041734055, -0.16833009, 0.10845585, 0.97885686)
+bones/149/scale = Vector3(0.6000001, 0.60000014, 0.60000026)
+bones/150/position = Vector3(-0.032949187, -0.13605252, 0.089056596)
+bones/150/rotation = Quaternion(0.010163177, 0.4144617, 0.9043883, 0.10099497)
+bones/151/position = Vector3(-0.123823084, -0.11584018, 0.060138997)
+bones/151/rotation = Quaternion(-0.14286831, 0.41685095, 0.88590235, 0.14491719)
+bones/152/position = Vector3(0.06186299, -0.16173957, 0.054353017)
+bones/152/rotation = Quaternion(0.21291652, 0.4050782, 0.8890971, 0.00919763)
+bones/153/position = Vector3(0.095631056, -0.16243654, -0.097618245)
+bones/153/rotation = Quaternion(0.8004931, 0.20849726, 0.51838785, -0.21682633)
+bones/154/position = Vector3(-0.24380785, 0.0854598, 3.5387664)
+bones/154/rotation = Quaternion(-0.014168611, 0.60885704, -0.115341425, -0.78472203)
+bones/154/scale = Vector3(0.6000001, 0.60000026, 0.6000004)
+bones/155/position = Vector3(0.23689127, 0.08729455, 3.5395718)
+bones/155/rotation = Quaternion(0.012037871, 0.6075912, -0.11232157, 0.7861756)
+bones/155/scale = Vector3(0.6, 0.60000026, 0.60000026)
+bones/156/position = Vector3(0.020394478, 0.54581493, 0.9351909)
+bones/156/rotation = Quaternion(0.06755242, 8.0981747e-19, -9.035353e-20, 0.9977157)
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=617797845]
+root_node = NodePath("../Pivot/Lemur_godot")
+tree_root = SubResource("AnimationNodeStateMachine_8lnu8")
+anim_player = NodePath("../Pivot/Lemur_godot/AnimationPlayer")
+script = ExtResource("4_xqkq7")
+debug_tree_setup = true
+
+[editable path="Pivot/Lemur_godot"]
